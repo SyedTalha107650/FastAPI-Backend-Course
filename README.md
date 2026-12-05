@@ -64,6 +64,7 @@ I believe in learning by doing. My approach focuses on understanding fundamental
 
 - **GitHub Profile:** [Explore My GitHub](https://github.com/syedTalha1076)
 - **IEEE Research Publication:** [View My Research Paper](https://ieeexplore.ieee.org/abstract/document/11321447/)
+- **LinkedIn Profile:** (https://www.linkedin.com/in/syed-talha-ali-shah-6a88b6320/)
 
 ---
 
