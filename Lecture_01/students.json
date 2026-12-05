@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Muhammad Ahmed",
+        "age": 20,
+        "email": "muhammad.ahmed@example.com",
+        "course": "FastAPI Backend Development",
+        "marks": 88
+    },
+    {
+        "name": "Ayesha Khan",
+        "age": 21,
+        "email": "ayesha.khan@example.com",
+        "course": "Python Programming",
+        "marks": 92
+    },
+    {
+        "name": "Abdullah Ali",
+        "age": 19,
+        "email": "abdullah.ali@example.com",
+        "course": "Database Management",
+        "marks": 79
+    },
+    {
+        "name": "Fatima Noor",
+        "age": 22,
+        "email": "fatima.noor@example.com",
+        "course": "Web Development",
+        "marks": 95
+    },
+    {
+        "name": "Usman Tariq",
+        "age": 20,
+        "email": "usman.tariq@example.com",
+        "course": "FastAPI Backend Development",
+        "marks": 84
+    },
+    {
+        "name": "Maryam Hassan",
+        "age": 18,
+        "email": "maryam.hassan@example.com",
+        "course": "Python Programming",
+        "marks": 90
+    },
+    {
+        "name": "Ibrahim Shah",
+        "age": 23,
+        "email": "ibrahim.shah@example.com",
+        "course": "Database Management",
+        "marks": 76
+    },
+    {
+        "name": "Zainab Malik",
+        "age": 21,
+        "email": "zainab.malik@example.com",
+        "course": "Web Development",
+        "marks": 87
+    },
+    {
+        "name": "Hamza Yousaf",
+        "age": 20,
+        "email": "hamza.yousaf@example.com",
+        "course": "FastAPI Backend Development",
+        "marks": 81
+    },
+    {
+        "name": "Khadija Bibi",
+        "age": 19,
+        "email": "khadija.bibi@example.com",
+        "course": "Python Programming",
+        "marks": 93
+    }
+]

@@ -1,0 +1,20 @@
+[project]
+name = "lecture-01"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Syed Talha Ali Shah", email = "talhaalikhan1076@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.165.1",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+lecture-01 = "lecture_01:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
